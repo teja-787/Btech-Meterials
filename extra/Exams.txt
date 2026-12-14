@@ -1,0 +1,46 @@
+Exams:
+Maths End Semester Exam Instructions:
+Duration: 2 hrs 30 mins
+Exam Pattern:
+• Evalify Test – 10 marks
+     ->Preparation : Go through previous Evalify tests and collect Maths Evalify questions from AIDS students.
+•Coding – 30 marks
+     ->5 or 6 questions will be given, choose any 3 and solve.
+     ->MATLAB coding.
+     ->Try to finish in 1 hour.
+     ->Refer to all the codes sir shared previously.
+•Descriptive – 60 marks
+     ->4 modules → 15 marks each (equal weightage).
+     ->Study all 4 modules.
+     ->Don’t skip any question. If unsure, write something related.
+Time strategy:
+1.Start with Evalify and complete quickly
+2.Take ~1 hour for coding
+3.Use the rest of the time for descriptive
+
+Biology End Semester Exam:
+20 MARKS CODING -- Unit-3 (Pseudo Code)
+30 MARKS MCQ's --all chapters
+50 MARKS DESCRIPTIVE -- 5*4 ,, 3*10
+Equal weightage to all chapters
+
+Fluids End Semester Exam:
+Conservation of Mass, Momentum , Energy -- derivations
+Boyler's law , Bernouli's law
+Read 1st Textbook
+
+Computer Architecture:
+Read all pdf's sent by mam
+and make clean notes and be able to write any type of questions and able to write
+
+NLP:
+Read all the pdf's sent by sir
+make notes and learn all concepts be able to write theory clearly and cleanly
+code: MCQ's
+Theory: Normally go with Curriculum
+
+Ramayana:
+Learn all pdf's sent in group
+
+Signal Acquisition and processing:
+learn all pdf's sent by sir
